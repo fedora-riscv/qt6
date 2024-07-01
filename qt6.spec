@@ -1,6 +1,6 @@
 
 Name: qt6
-Version: 6.7.1
+Version: 6.7.2
 Release: 1%{?dist}
 Summary: Qt6 meta package
 License: GPL-3.0-only
@@ -148,6 +148,9 @@ echo "- Qt6 devel meta package" > %{buildroot}%{_docdir}/qt6-devel/README
 
 
 %changelog
+* Mon Jul 01 2024 Jan Grulich <jgrulich@redhat.com> - 6.7.2-1
+- 6.7.2
+
 * Tue May 21 2024 Jan Grulich <jgrulich@redhat.com> - 6.7.1-1
 - 6.7.1
 
