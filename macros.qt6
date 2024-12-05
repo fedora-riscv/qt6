@@ -15,7 +15,7 @@
 %_qt6_importdir %{_qt6_archdatadir}/imports
 %_qt6_libdir %{_libdir}
 %_qt6_libexecdir %{_qt6_archdatadir}/libexec
-%_qt6_metatypesdir %{_qt6_archdatadir/metatypes
+%_qt6_metatypesdir %{_qt6_archdatadir}/metatypes
 %_qt6_mkspecsdir %{_qt6_archdatadir}/mkspecs
 %_qt6_plugindir %{_qt6_archdatadir}/plugins
 %_qt6_qmldir %{_qt6_archdatadir}/qml
