@@ -197,10 +197,10 @@ echo "- Qt6 devel meta package" > %{buildroot}%{_docdir}/qt6-devel/README
 
 
 %changelog
-* Thu Dec 05 2024 Jan Grulich <grulja@gmail.com> - 6.8.1-2
-- Add %qt6_metatypesdir and %qt6_descriptionsdir macros
+* Thu Dec 05 2024 Jan Grulich <jgrulich@redhat.com> - 6.8.1-2
+- Add qt6_metatypesdir and qt6_descriptionsdir macros
 
-* Mon Dec 02 2024 Jan Grulich <grulja@gmail.com> - 6.8.1-1
+* Mon Dec 02 2024 Jan Grulich <jgrulich@redhat.com> - 6.8.1-1
 - 6.8.1
 
 * Wed Oct 09 2024 Jan Grulich <jgrulich@redhat.com> - 6.8.0-1
